@@ -27,6 +27,13 @@ Companion repository for the book by **Satya Sekhar Das Mandal**. It contains be
 | 19 | AI observability and cost optimization | Synthetic token-cost estimator |
 | 20 | Enterprise AI reference implementation | Governed workflow simulation |
 
+
+## Companion learning portal
+
+A searchable, mobile-friendly chapter portal is maintained in [docs/portal](docs/portal/). It links each of the 20 chapters to its guide, labs, and example directories. The portal is configured for GitHub Pages deployment through [the Pages workflow](.github/workflows/pages.yml).
+
+To publish it, open **Settings → Pages** in the repository and ensure the build and deployment source is **GitHub Actions**. Then open the **Actions** tab and check the “Deploy learning portal to GitHub Pages” workflow. Once deployment succeeds, GitHub will show the published site URL in the Pages settings and workflow deployment environment.
+
 ## Quick start
 
 ```bash
