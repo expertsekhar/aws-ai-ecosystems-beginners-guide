@@ -1,0 +1,11 @@
+flowchart LR
+ U[Authenticated users] --> APP[Application runtime]
+ IDP[Identity provider] --> APP
+ APP --> IAM[IAM workload role]
+ IAM --> BR[Amazon Bedrock]
+ APP --> RET[Approved retrieval store]
+ KMS[AWS KMS] -. encryption .-> RET
+ BR --> G[Guardrails and output checks]
+ G --> APP
+ APP --> LOG[Protected audit logs]
+ SEC[Security monitoring] --> LOG
