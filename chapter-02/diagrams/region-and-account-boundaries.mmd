@@ -1,0 +1,9 @@
+flowchart TB
+    USER[Developer / Workload Identity] --> IAM[IAM Role and Policy]
+    IAM --> ACCOUNT[AWS Account Boundary]
+    ACCOUNT --> R1[Region A]
+    ACCOUNT --> R2[Region B]
+    R1 --> SVC1[Regional AI and Data Services]
+    R2 --> SVC2[Regional AI and Data Services]
+    ORG[AWS Organizations / SCPs] -. guardrails .-> ACCOUNT
+    LOG[Audit and Monitoring] -. observe .-> ACCOUNT

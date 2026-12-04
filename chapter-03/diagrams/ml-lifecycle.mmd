@@ -1,0 +1,8 @@
+flowchart LR
+    DATA[Dataset] --> SPLIT[Train / Validation / Test]
+    SPLIT --> TRAIN[Train Model]
+    TRAIN --> EVAL[Evaluate Metrics]
+    EVAL -->|Meets criteria| PACKAGE[Package Model]
+    EVAL -->|Does not meet criteria| TUNE[Improve Features / Hyperparameters]
+    TUNE --> TRAIN
+    PACKAGE --> DEPLOY[Deploy and Monitor]

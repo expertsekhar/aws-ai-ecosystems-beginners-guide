@@ -1,0 +1,7 @@
+flowchart LR
+    DEV[Developer Workstation] --> CLI[AWS CLI / Boto3]
+    CLI --> PROFILE[Named Profile or Identity Center]
+    PROFILE --> STS[STS Identity Verification]
+    STS --> AWS[AWS Account and Selected Region]
+    ALERT[Budget and Billing Alerts] -. monitor .-> AWS
+    MFA[MFA and Least Privilege] -. protect .-> PROFILE
