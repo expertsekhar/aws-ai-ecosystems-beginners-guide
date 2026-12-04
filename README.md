@@ -37,9 +37,9 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. Chapter 12's local vector-search demo requires `scikit-learn`: `python -m pip install scikit-learn`. Other chapter-specific AWS prerequisites are documented in each lab. AWS examples use the standard credential provider chain; never hard-code access keys.
+On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. The requirements file includes `scikit-learn` for the local classification and TF-IDF retrieval examples. Other chapter-specific AWS prerequisites are documented in each lab. AWS examples use the standard credential provider chain; never hard-code access keys.
 
-## AWS cost and safety
+## Quality checks\n\nA GitHub Actions workflow compiles all Python examples and runs selected local, non-AWS smoke examples on pushes, pull requests, and manual dispatch. AWS-connected examples are intentionally excluded from automated execution because they require credentials, permissions, and may incur charges. A passing workflow does not mean live AWS integrations have been tested.\n\n## AWS cost and safety
 
 - Check model availability, permissions, and pricing in your selected Region.
 - AWS inference, retrieval, and customization can incur charges.
