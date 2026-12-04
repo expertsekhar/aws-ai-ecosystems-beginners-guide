@@ -1,0 +1,16 @@
+flowchart TB
+    U[Users and Enterprise Applications] --> API[Application/API Layer]
+    API --> AUTH[Identity, IAM and Network Controls]
+    AUTH --> ORCH[Application and Agent Orchestration]
+    ORCH --> FM[Foundation Models - Amazon Bedrock]
+    ORCH --> ML[ML Development and Hosting - SageMaker AI]
+    ORCH --> CV[Vision and Document AI Services]
+    ORCH --> LANG[Speech, Language and Text Services]
+    DATA[Enterprise Data Sources] --> ING[Ingestion and Event Integration]
+    ING --> LAKE[Data Lake, Catalog and Search]
+    LAKE --> RAG[Embeddings, Retrieval and Knowledge Bases]
+    RAG --> ORCH
+    GOV[Governance, Guardrails, Audit and Policy] -. controls .-> ORCH
+    GOV -. controls .-> DATA
+    OBS[Logging, Evaluation, Monitoring and FinOps] -. observes .-> ORCH
+    OBS -. observes .-> ML
