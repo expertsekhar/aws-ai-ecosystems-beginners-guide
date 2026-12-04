@@ -1,0 +1,17 @@
+flowchart TD
+ USER[Employee] --> ID[Identity and authorization]
+ ID --> API[Application API]
+ API --> ING[Document ingestion and metadata]
+ ING --> STORE[Governed document store]
+ API --> RET[Access-aware retrieval]
+ STORE --> RET
+ RET --> ORCH[Workflow orchestrator]
+ ORCH --> GUARD[Input and output policy checks]
+ GUARD --> MODEL[Foundation model endpoint]
+ MODEL --> EVAL[Grounding and response validation]
+ EVAL --> REVIEW[Human review]
+ REVIEW --> OUT[Approved response]
+ API --> AUDIT[Audit and telemetry]
+ ORCH --> AUDIT
+ OUT --> AUDIT
+ AUDIT --> OPS[Quality and cost dashboards]
