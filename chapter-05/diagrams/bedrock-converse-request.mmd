@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant User
+    participant App as Python Application
+    participant IAM as AWS Identity
+    participant Bedrock as Bedrock Runtime
+    participant FM as Foundation Model
+    User->>App: Enter prompt
+    App->>IAM: Resolve configured credentials
+    App->>Bedrock: Converse(modelId, messages)
+    Bedrock->>FM: Route inference request
+    FM-->>Bedrock: Generated response
+    Bedrock-->>App: Output and token usage
+    App-->>User: Display response

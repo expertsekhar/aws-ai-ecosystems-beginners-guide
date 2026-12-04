@@ -1,0 +1,17 @@
+flowchart TD
+    START[Define business problem] --> TYPE{What is the task?}
+    TYPE -->|Generate or reason| FM[Evaluate Bedrock]
+    TYPE -->|Train custom ML| ML[Evaluate SageMaker AI]
+    TYPE -->|Image or video| CV[Evaluate Rekognition / custom ML]
+    TYPE -->|Extract documents| DOC[Evaluate Textract]
+    TYPE -->|Speech| SP[Evaluate Transcribe / Polly]
+    TYPE -->|Translate text| TR[Evaluate Translate]
+    TYPE -->|Analyse text| NLP[Evaluate Comprehend]
+    FM --> CHECK[Validate quality, security, Region, quota and cost]
+    ML --> CHECK
+    CV --> CHECK
+    DOC --> CHECK
+    SP --> CHECK
+    TR --> CHECK
+    NLP --> CHECK
+    CHECK --> PILOT[Run a representative proof of concept]
