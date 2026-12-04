@@ -34,6 +34,10 @@ A searchable, mobile-friendly chapter portal is maintained in [docs/portal](docs
 
 To publish it, open **Settings → Pages** in the repository and ensure the build and deployment source is **GitHub Actions**. Then open the **Actions** tab and check the “Deploy learning portal to GitHub Pages” workflow. Once deployment succeeds, GitHub will show the published site URL in the Pages settings and workflow deployment environment.
 
+## Book-to-code cross-reference
+
+Use the [book-to-code map](docs/book-map.md) to move from each chapter topic to its repository guide, Python example, hands-on lab, architecture diagram, and execution notes. The map follows the current repository chapter structure and does not assign print page numbers.
+
 ## Quick start
 
 ```bash
