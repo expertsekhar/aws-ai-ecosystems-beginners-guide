@@ -16,8 +16,11 @@ Companion repository for the book by **Satya Sekhar Das Mandal**. It contains be
 | 08 | Retrieval-Augmented Generation | Knowledge Base query |
 | 09 | Managed agents | Invoke a deployed Bedrock Agent |
 | 10 | Agent orchestration | Bounded local workflow |
-
-Chapters 11 onward will be added as companion material develops.
+| 11 | Multimodal AI | Image request preparation |
+| 12 | Embeddings and vector search | Local semantic retrieval |
+| 13 | Model evaluation | Deterministic evaluation harness |
+| 14 | Model customization | JSONL training-data validator |
+| 15 | Responsible AI governance | AI risk register |
 
 ## Quick start
 
@@ -29,12 +32,12 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. Some chapters have additional dependencies or AWS prerequisites documented in their lab files. AWS examples use the standard credential provider chain; never hard-code access keys.
+On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. Chapter 12's local vector-search demo requires `scikit-learn`: `python -m pip install scikit-learn`. Other chapter-specific AWS prerequisites are documented in each lab. AWS examples use the standard credential provider chain; never hard-code access keys.
 
 ## AWS cost and safety
 
 - Check model availability, permissions, and pricing in your selected Region.
-- AWS inference and retrieval calls may incur charges.
+- AWS inference, retrieval, and customization can incur charges.
 - Examples do not provision infrastructure unless a lab explicitly says so.
 - Use test data and least-privilege IAM policies.
 - Never commit credentials, customer data, or confidential documents.
