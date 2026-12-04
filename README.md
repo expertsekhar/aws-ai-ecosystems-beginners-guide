@@ -59,6 +59,10 @@ On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. The require
 - Never commit credentials, customer data, or confidential documents.
 - Treat model output and retrieved content as untrusted input.
 
+## Quality and reader-readiness audit
+
+See the [repository quality and reader-readiness audit](docs/quality-audit.md) for checked resources, test coverage, implementation boundaries, and the remaining GitHub Pages publishing action.
+
 ## Documentation
 
 See [AWS references](docs/aws-references.md), [architecture](architecture/README.md), and [security guidance](SECURITY.md).
