@@ -1,0 +1,10 @@
+flowchart TD
+ A[Source documents] --> B[Parse and clean]
+ B --> C[Chunk documents]
+ C --> D[Embeddings]
+ D --> E[Vector index]
+ F[Question] --> G[Retrieve relevant chunks]
+ E --> G
+ G --> H[Grounded prompt]
+ H --> I[Foundation model]
+ I --> J[Answer with citations]
