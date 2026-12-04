@@ -1,0 +1,2 @@
+{"model":"example-small-model","feature":"case-summary","input_tokens":1200,"output_tokens":350}
+{"model":"example-small-model","feature":"document-qa","input_tokens":2400,"output_tokens":500}
