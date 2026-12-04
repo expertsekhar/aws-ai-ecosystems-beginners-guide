@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Companion learning portal for AWS AI Ecosystems: A Beginner's Guide by Satya Sekhar Das Mandal. Explore 20 chapters, code examples, architecture diagrams, and hands-on labs.">
+<title>AWS AI Ecosystems — Learning Portal</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#5d687b;--line:#e1e6ee;--paper:#f6f8fb;--accent:#2458a6;--accent2:#eaf1ff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{background:#101d33;color:white;padding:58px 0 48px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:#b7c9e9;font-weight:700}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;max-width:800px;margin:14px 0}
+header p{max-width:720px;color:#d7e0ef;font-size:1.1rem}.byline{color:#aebed6;font-size:.94rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;padding:11px 17px;border-radius:9px;background:white;color:#102344;font-weight:700}.btn.secondary{background:transparent;border:1px solid #7385a2;color:white}
+main{padding:38px 0 70px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-68px;position:relative}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 6px 22px #13294b0b}.stat strong{font-size:1.6rem;display:block}.stat span{color:var(--muted);font-size:.9rem}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:42px 0 18px}.section-head h2{margin:0;font-size:1.8rem}.section-head p{margin:4px 0 0;color:var(--muted)}
+input{width:min(100%,360px);padding:12px 14px;border:1px solid #cbd4e1;border-radius:9px;font:inherit;background:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.chapter{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;min-width:0}.chapter-top{display:flex;justify-content:space-between;align-items:center}.number{font-weight:800;color:var(--accent);background:var(--accent2);border-radius:8px;padding:4px 9px}.tag{font-size:.72rem;color:var(--muted);background:#f0f2f6;border-radius:20px;padding:4px 8px}.chapter h3{font-size:1.12rem;line-height:1.3;margin:16px 0 7px}.chapter p{color:var(--muted);margin:0 0 16px;min-height:48px}.links{display:flex;flex-wrap:wrap;gap:12px;font-size:.88rem;font-weight:650}.path{display:grid;grid-template-columns:1fr 1fr;gap:18px}.path article{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.path h3{margin:0 0 8px}.path p{color:var(--muted);margin:0}
+.notice{background:#fff8e8;border:1px solid #f1dfb7;border-radius:12px;padding:17px 19px;color:#604b1f;margin-top:28px}.notice strong{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.wrap{padding:0 17px}.grid,.path,.stats{grid-template-columns:1fr}.stats{margin-top:18px}.section-head{display:block}.section-head input{margin-top:14px}.chapter p{min-height:0}header{padding:42px 0}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="eyebrow">Practical companion learning portal</div>
+<h1>AWS AI Ecosystems:<br>A Beginner’s Guide</h1>
+<p>Learn how to design, build, govern, and operate AI solutions on AWS through structured chapters, runnable examples, architecture diagrams, and hands-on labs.</p>
+<div class="byline">By Satya Sekhar Das Mandal · 20 chapters · Beginner to enterprise practice</div>
+<div class="actions"><a class="btn" href="https://github.com/expertsekhar/aws-ai-ecosystems-beginners-guide">Explore GitHub repository ↗</a><a class="btn secondary" href="../README.md">Read repository guide</a></div>
+</div></header>
+<main class="wrap">
+<div class="stats"><div class="stat"><strong>20</strong><span>Structured chapters</span></div><div class="stat"><strong>Labs + code</strong><span>Practice alongside concepts</span></div><div class="stat"><strong>AWS-focused</strong><span>Architecture, security, and operations</span></div></div>
+<section><div class="section-head"><div><h2>Choose your learning path</h2><p>Start with foundations, then progress to enterprise implementation.</p></div></div>
+<div class="path"><article><h3>01–10 · Foundations</h3><p>Understand AWS identity and Regions, machine learning, Bedrock, prompts, RAG, agents, and orchestration.</p></article><article><h3>11–20 · Enterprise practice</h3><p>Explore multimodal AI, vector search, evaluation, governance, security, integration, LLMOps, observability, and reference architecture.</p></article></div></section>
+<section><div class="section-head"><div><h2>Chapter library</h2><p>Each chapter links to its guide, lab, and example directory.</p></div><input id="search" type="search" placeholder="Search chapters or topics…" aria-label="Search chapters"></div>
+<div class="grid" id="chapters"><article class="chapter" data-search="01 AWS foundations Identity and environment check">
+<div class="chapter-top"><span class="number">01</span><span class="tag">Foundations</span></div>
+<h3>AWS foundations</h3><p>Identity and environment check</p>
+<div class="links"><a href="../chapter-01/README.md">Chapter guide</a><a href="../chapter-01/labs/">Hands-on lab</a><a href="../chapter-01/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="02 Accounts, Regions, and identity Boundaries and identity">
+<div class="chapter-top"><span class="number">02</span><span class="tag">Foundations</span></div>
+<h3>Accounts, Regions, and identity</h3><p>Boundaries and identity</p>
+<div class="links"><a href="../chapter-02/README.md">Chapter guide</a><a href="../chapter-02/labs/">Hands-on lab</a><a href="../chapter-02/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="03 Machine learning foundations Local classification">
+<div class="chapter-top"><span class="number">03</span><span class="tag">Foundations</span></div>
+<h3>Machine learning foundations</h3><p>Local classification</p>
+<div class="links"><a href="../chapter-03/README.md">Chapter guide</a><a href="../chapter-03/labs/">Hands-on lab</a><a href="../chapter-03/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="04 AWS AI service selection Service selection helper">
+<div class="chapter-top"><span class="number">04</span><span class="tag">Foundations</span></div>
+<h3>AWS AI service selection</h3><p>Service selection helper</p>
+<div class="links"><a href="../chapter-04/README.md">Chapter guide</a><a href="../chapter-04/labs/">Hands-on lab</a><a href="../chapter-04/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="05 First foundation-model call Bedrock Converse">
+<div class="chapter-top"><span class="number">05</span><span class="tag">Foundations</span></div>
+<h3>First foundation-model call</h3><p>Bedrock Converse</p>
+<div class="links"><a href="../chapter-05/README.md">Chapter guide</a><a href="../chapter-05/labs/">Hands-on lab</a><a href="../chapter-05/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="06 Amazon Nova Nova Converse">
+<div class="chapter-top"><span class="number">06</span><span class="tag">Foundations</span></div>
+<h3>Amazon Nova</h3><p>Nova Converse</p>
+<div class="links"><a href="../chapter-06/README.md">Chapter guide</a><a href="../chapter-06/labs/">Hands-on lab</a><a href="../chapter-06/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="07 Prompt engineering Prompt evaluation">
+<div class="chapter-top"><span class="number">07</span><span class="tag">Foundations</span></div>
+<h3>Prompt engineering</h3><p>Prompt evaluation</p>
+<div class="links"><a href="../chapter-07/README.md">Chapter guide</a><a href="../chapter-07/labs/">Hands-on lab</a><a href="../chapter-07/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="08 Retrieval-Augmented Generation Knowledge Base query">
+<div class="chapter-top"><span class="number">08</span><span class="tag">Foundations</span></div>
+<h3>Retrieval-Augmented Generation</h3><p>Knowledge Base query</p>
+<div class="links"><a href="../chapter-08/README.md">Chapter guide</a><a href="../chapter-08/labs/">Hands-on lab</a><a href="../chapter-08/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="09 Managed agents Invoke a deployed Bedrock Agent">
+<div class="chapter-top"><span class="number">09</span><span class="tag">Foundations</span></div>
+<h3>Managed agents</h3><p>Invoke a deployed Bedrock Agent</p>
+<div class="links"><a href="../chapter-09/README.md">Chapter guide</a><a href="../chapter-09/labs/">Hands-on lab</a><a href="../chapter-09/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="10 Agent orchestration Bounded local workflow">
+<div class="chapter-top"><span class="number">10</span><span class="tag">Foundations</span></div>
+<h3>Agent orchestration</h3><p>Bounded local workflow</p>
+<div class="links"><a href="../chapter-10/README.md">Chapter guide</a><a href="../chapter-10/labs/">Hands-on lab</a><a href="../chapter-10/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="11 Multimodal AI Image request preparation">
+<div class="chapter-top"><span class="number">11</span><span class="tag">Enterprise practice</span></div>
+<h3>Multimodal AI</h3><p>Image request preparation</p>
+<div class="links"><a href="../chapter-11/README.md">Chapter guide</a><a href="../chapter-11/labs/">Hands-on lab</a><a href="../chapter-11/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="12 Embeddings and vector search Local retrieval demonstration">
+<div class="chapter-top"><span class="number">12</span><span class="tag">Enterprise practice</span></div>
+<h3>Embeddings and vector search</h3><p>Local retrieval demonstration</p>
+<div class="links"><a href="../chapter-12/README.md">Chapter guide</a><a href="../chapter-12/labs/">Hands-on lab</a><a href="../chapter-12/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="13 Model evaluation Evaluation harness">
+<div class="chapter-top"><span class="number">13</span><span class="tag">Enterprise practice</span></div>
+<h3>Model evaluation</h3><p>Evaluation harness</p>
+<div class="links"><a href="../chapter-13/README.md">Chapter guide</a><a href="../chapter-13/labs/">Hands-on lab</a><a href="../chapter-13/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="14 Model customization Training-data validator">
+<div class="chapter-top"><span class="number">14</span><span class="tag">Enterprise practice</span></div>
+<h3>Model customization</h3><p>Training-data validator</p>
+<div class="links"><a href="../chapter-14/README.md">Chapter guide</a><a href="../chapter-14/labs/">Hands-on lab</a><a href="../chapter-14/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="15 Responsible AI governance AI risk register">
+<div class="chapter-top"><span class="number">15</span><span class="tag">Enterprise practice</span></div>
+<h3>Responsible AI governance</h3><p>AI risk register</p>
+<div class="links"><a href="../chapter-15/README.md">Chapter guide</a><a href="../chapter-15/labs/">Hands-on lab</a><a href="../chapter-15/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="16 AWS AI security architecture Security posture checklist">
+<div class="chapter-top"><span class="number">16</span><span class="tag">Enterprise practice</span></div>
+<h3>AWS AI security architecture</h3><p>Security posture checklist</p>
+<div class="links"><a href="../chapter-16/README.md">Chapter guide</a><a href="../chapter-16/labs/">Hands-on lab</a><a href="../chapter-16/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="17 Enterprise AI integration Event routing and idempotency">
+<div class="chapter-top"><span class="number">17</span><span class="tag">Enterprise practice</span></div>
+<h3>Enterprise AI integration</h3><p>Event routing and idempotency</p>
+<div class="links"><a href="../chapter-17/README.md">Chapter guide</a><a href="../chapter-17/labs/">Hands-on lab</a><a href="../chapter-17/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="18 MLOps and LLMOps Release gate and rollback">
+<div class="chapter-top"><span class="number">18</span><span class="tag">Enterprise practice</span></div>
+<h3>MLOps and LLMOps</h3><p>Release gate and rollback</p>
+<div class="links"><a href="../chapter-18/README.md">Chapter guide</a><a href="../chapter-18/labs/">Hands-on lab</a><a href="../chapter-18/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="19 AI observability and cost optimization Usage and cost estimator">
+<div class="chapter-top"><span class="number">19</span><span class="tag">Enterprise practice</span></div>
+<h3>AI observability and cost optimization</h3><p>Usage and cost estimator</p>
+<div class="links"><a href="../chapter-19/README.md">Chapter guide</a><a href="../chapter-19/labs/">Hands-on lab</a><a href="../chapter-19/examples/">Code examples</a></div>
+</article>
+<article class="chapter" data-search="20 Enterprise AI reference implementation Governed workflow simulation">
+<div class="chapter-top"><span class="number">20</span><span class="tag">Enterprise practice</span></div>
+<h3>Enterprise AI reference implementation</h3><p>Governed workflow simulation</p>
+<div class="links"><a href="../chapter-20/README.md">Chapter guide</a><a href="../chapter-20/labs/">Hands-on lab</a><a href="../chapter-20/examples/">Code examples</a></div>
+</article></div><p id="empty" hidden>No chapters match that search. Try another keyword.</p></section>
+<div class="notice"><strong>Important: AWS usage and costs</strong>Several examples are local simulations. AWS-connected exercises may require an AWS account, permissions, and billable resources. Review each chapter’s prerequisites, cost notes, and cleanup instructions before running cloud workloads. Never commit credentials or confidential data.</div>
+</main>
+<footer><div class="wrap">Companion resource for <em>AWS AI Ecosystems: A Beginner’s Guide</em>. Code and labs are learning aids; verify current AWS documentation before production use.</div></footer>
+<script>
+const input=document.getElementById('search'),items=[...document.querySelectorAll('.chapter')],empty=document.getElementById('empty');
+input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();let shown=0;for(const item of items){const match=item.dataset.search.toLowerCase().includes(q);item.hidden=!match;if(match)shown++;}empty.hidden=shown!==0;});
+</script></body></html>
