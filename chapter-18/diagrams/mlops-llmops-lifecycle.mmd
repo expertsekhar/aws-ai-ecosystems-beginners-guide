@@ -1,0 +1,12 @@
+flowchart TD
+ SRC[Code prompts data model config] --> BUILD[Versioned build]
+ BUILD --> TEST[Quality and safety evaluation]
+ TEST --> G{Release gates pass?}
+ G -->|No| FIX[Fix and re-evaluate]
+ FIX --> BUILD
+ G -->|Yes| STAGE[Staging]
+ STAGE --> CANARY[Canary traffic]
+ CANARY --> MON[Production telemetry]
+ MON -->|Healthy| PROD[Progressive promotion]
+ MON -->|Regression| ROLL[Rollback]
+ PROD --> REG[Release registry and audit]
