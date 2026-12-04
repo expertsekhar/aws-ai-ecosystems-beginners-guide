@@ -1,35 +1,23 @@
-# AWS AI Ecosystems: A Beginner’s Guide
+# AWS AI Ecosystems: A Beginner's Guide
 
-**Author:** Satya Sekhar Das Mandal
-
-Companion repository for the book. It contains runnable examples, architecture references, guided labs, checkpoints, and links to official AWS documentation.
-
-> AWS services, model availability, Regions, quotas, and SDK interfaces change. Verify current details in the linked AWS documentation before running a lab.
+Companion repository for the book by **Satya Sekhar Das Mandal**. It contains beginner-friendly examples, architecture diagrams, checkpoints, and hands-on labs.
 
 ## Learning path
 
-1. Start with `getting-started/` and the AWS account safety checklist.
-2. Follow the chapter folders in numerical order.
-3. Read each lab's prerequisites and estimated cost exposure before deploying anything.
-4. Complete the checkpoint and record your observations.
-5. Delete resources using the cleanup steps immediately after each lab.
+| Chapter | Focus | Practical material |
+|---|---|---|
+| 01 | AWS foundations | Environment and identity check |
+| 02 | Accounts, Regions, and identity | Region and identity check |
+| 03 | Machine learning foundations | Local classification |
+| 04 | AWS AI service selection | Service selection helper |
+| 05 | First foundation-model call | Bedrock Converse |
+| 06 | Amazon Nova | Nova Converse |
+| 07 | Prompt engineering | Prompt evaluation |
+| 08 | Retrieval-Augmented Generation | Knowledge Base query |
+| 09 | Managed agents | Invoke a deployed Bedrock Agent |
+| 10 | Agent orchestration | Bounded local workflow |
 
-## Repository map
-
-- `getting-started/` — environment setup, identity, budget alerts and safe defaults
-- `chapter-01` … `chapter-30` — chapter-aligned examples, labs, diagrams and checkpoints
-- `architecture/` — reusable ecosystem and enterprise reference diagrams
-- `shared/` — common Python helpers and configuration templates
-- `docs/` — AWS references and troubleshooting
-
-## Safety and cost controls
-
-- Never commit AWS access keys, secret keys, session tokens, `.env` files, or personal data.
-- Prefer IAM roles and temporary credentials; use least-privilege permissions.
-- Set an AWS Budget and billing alert before running labs.
-- Labs are **not guaranteed to be free**. Managed AI endpoints, model invocation, storage, networking, logging and training can incur charges.
-- Every deployable lab must document cost drivers, teardown steps, and verification that resources were removed.
-- Do not deploy public endpoints or expose data unless the lab explicitly requires it and the security implications are understood.
+Chapters 11 onward will be added as companion material develops.
 
 ## Quick start
 
@@ -38,10 +26,24 @@ git clone https://github.com/expertsekhar/aws-ai-ecosystems-beginners-guide.git
 cd aws-ai-ecosystems-beginners-guide
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-## License
+On Windows PowerShell, activate with `.venv\\Scripts\\Activate.ps1`. Some chapters have additional dependencies or AWS prerequisites documented in their lab files. AWS examples use the standard credential provider chain; never hard-code access keys.
 
-Code samples are provided for educational use. Confirm the final repository license before public release. AWS service names and logos are trademarks of Amazon.com, Inc. or its affiliates; this project is independent and is not endorsed by AWS.
+## AWS cost and safety
+
+- Check model availability, permissions, and pricing in your selected Region.
+- AWS inference and retrieval calls may incur charges.
+- Examples do not provision infrastructure unless a lab explicitly says so.
+- Use test data and least-privilege IAM policies.
+- Never commit credentials, customer data, or confidential documents.
+- Treat model output and retrieved content as untrusted input.
+
+## Documentation
+
+See [AWS references](docs/aws-references.md), [architecture](architecture/README.md), and [security guidance](SECURITY.md).
+
+## Disclaimer
+
+AWS service capabilities, API support, model IDs, pricing, and regional availability change. Verify current AWS documentation before deployment. Examples are educational and require review before production use.
