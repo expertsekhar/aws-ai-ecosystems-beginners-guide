@@ -1,0 +1,14 @@
+flowchart TD
+ A[Request] --> B[Validate scope]
+ B --> C[Create bounded tasks]
+ C --> D[Research worker]
+ C --> E[Risk worker]
+ D --> F[Validate outputs]
+ E --> F
+ F --> G[Aggregate result]
+ G --> H{Consequential action?}
+ H -- No --> J[Return result]
+ H -- Yes --> I[Human approval]
+ I --> K{Approved?}
+ K -- Yes --> L[Authorized action service]
+ K -- No --> M[Stop and record]
