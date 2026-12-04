@@ -1,0 +1,11 @@
+flowchart TD
+ P[AI governance policy] --> D[Data and privacy controls]
+ P --> M[Model and prompt controls]
+ P --> T[Tool and authorization controls]
+ P --> O[Output and user safeguards]
+ D --> R[Risk and compliance evidence]
+ M --> R
+ T --> R
+ O --> R
+ R --> V[Monitoring and review]
+ V --> P
