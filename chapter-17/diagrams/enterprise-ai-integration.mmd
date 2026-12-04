@@ -1,0 +1,10 @@
+flowchart LR
+ CRM[CRM or ERP] --> BUS[Event bus]
+ BUS --> VAL[Schema and authorization]
+ VAL --> WF[Workflow orchestration]
+ WF --> AI[AI enrichment]
+ AI --> REVIEW[Human review]
+ REVIEW -->|Approved| API[Enterprise API]
+ REVIEW -->|Rejected| HOLD[Review queue]
+ WF --> DLQ[Dead-letter queue]
+ API --> SYS[System of record]
