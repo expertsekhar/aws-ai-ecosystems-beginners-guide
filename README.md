@@ -21,6 +21,11 @@ Companion repository for the book by **Satya Sekhar Das Mandal**. It contains be
 | 13 | Model evaluation | Deterministic evaluation harness |
 | 14 | Model customization | JSONL training-data validator |
 | 15 | Responsible AI governance | AI risk register |
+| 16 | AWS AI security architecture | Security posture checklist |
+| 17 | Enterprise AI integration | Event routing and idempotency |
+| 18 | MLOps and LLMOps | Deterministic release gate |
+| 19 | AI observability and cost optimization | Synthetic token-cost estimator |
+| 20 | Enterprise AI reference implementation | Governed workflow simulation |
 
 ## Quick start
 
