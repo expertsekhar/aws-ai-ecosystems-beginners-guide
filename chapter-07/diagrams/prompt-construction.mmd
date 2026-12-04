@@ -1,0 +1,9 @@
+flowchart TD
+ A[User request] --> B[Input validation]
+ C[Trusted policy] --> D[Prompt assembly]
+ E[Authorized context] --> D
+ B --> D
+ D --> F[Foundation model]
+ F --> G[Output validation]
+ G --> H[Response]
+ G --> I[Reject or repair]
