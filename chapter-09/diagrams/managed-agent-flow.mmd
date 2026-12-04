@@ -1,0 +1,10 @@
+flowchart LR
+ U[Application] --> R[InvokeAgent runtime]
+ R --> A[Bedrock Agent alias]
+ A --> P[Plan and select capability]
+ P --> K[Knowledge Base]
+ P --> T[Action group]
+ T --> X[Authorized backend]
+ K --> S[Grounded response]
+ X --> S
+ S --> O[Streamed completion]
