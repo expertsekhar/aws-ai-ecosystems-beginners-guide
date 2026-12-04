@@ -1,0 +1,9 @@
+flowchart TD
+ D[Documents] --> C[Chunking]
+ C --> E[Embedding model]
+ E --> I[Vector index]
+ Q[User query] --> QE[Query embedding]
+ QE --> S[Similarity search]
+ I --> S
+ S --> F[Filter and rerank]
+ F --> X[Relevant passages]
