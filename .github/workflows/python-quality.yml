@@ -1,0 +1,31 @@
+name: Python quality checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  syntax-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile all Python examples
+        run: python -m compileall -q .
+      - name: Run local, non-AWS smoke examples
+        run: |
+          python chapter-07/examples/prompt_evaluation.py
+          python chapter-10/examples/workflow_orchestrator.py
+          python chapter-13/examples/response_evaluator.py
+          python chapter-15/examples/ai_risk_register.py
+          python chapter-16/examples/security_posture_check.py
+          python chapter-17/examples/event_router.py
+          python chapter-18/examples/release_gate.py
+          python chapter-19/examples/usage_cost_estimator.py
+          python chapter-20/examples/reference_workflow.py
