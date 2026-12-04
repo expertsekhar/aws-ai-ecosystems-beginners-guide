@@ -1,0 +1,9 @@
+flowchart TD
+ D[Define task and risks] --> T[Create representative test set]
+ T --> R[Run model and prompt versions]
+ R --> M[Measure quality, safety, latency, cost]
+ M --> H[Human review]
+ H --> A{Meets acceptance criteria?}
+ A -- Yes --> P[Controlled release]
+ A -- No --> I[Improve prompt, data, or model]
+ I --> R
