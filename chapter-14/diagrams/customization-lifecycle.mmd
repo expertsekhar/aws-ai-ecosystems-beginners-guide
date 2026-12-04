@@ -1,0 +1,9 @@
+flowchart LR
+ A[Define measurable gap] --> B[Baseline evaluation]
+ B --> C[Prepare governed dataset]
+ C --> D[Validate and split data]
+ D --> E[Customization job]
+ E --> F[Evaluate held-out set]
+ F --> G{Improved safely?}
+ G -- Yes --> H[Controlled deployment]
+ G -- No --> I[Revise or abandon]
