@@ -1,0 +1,12 @@
+flowchart LR
+ APP[AI application] --> OTEL[Application telemetry]
+ APP --> BR[Amazon Bedrock]
+ BR --> CW[CloudWatch metrics]
+ BR -->|Optional invocation logs| LOG[CloudWatch Logs or S3]
+ OTEL --> DASH[Operational dashboard]
+ CW --> DASH
+ LOG --> COST[Usage and cost analysis]
+ BILL[AWS billing data] --> COST
+ DASH --> ALARM[Alerts and response]
+ COST --> OPT[Model and prompt optimization]
+ PRIV[Privacy access retention] -. governs .-> LOG
